@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=nurmdju45&label=Profile+Views&color=4c1&style=flat-square" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=nurmdju45&label=Profile+Views&color=4c82d8&style=flat-square" alt="Profile Views" />
 <img src="https://img.shields.io/github/followers/nurmdju45?label=Followers&style=flat-square" alt="Followers" />
 <img src="https://img.shields.io/github/stars/nurmdju45?label=Stars&style=flat-square" alt="Stars" />
 
